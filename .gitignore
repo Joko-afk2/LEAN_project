@@ -1,0 +1,113 @@
+# =========================
+# LEAN 4 / MATHLIB
+# =========================
+/.lake/
+/build/
+*.olean
+*.ilean
+*.trace
+
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# =========================
+# ENVIRONMENT VARIABLES
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# API KEYS / PRIVATE CREDENTIALS
+# =========================
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+id_ecdsa*
+adbkey
+adbkey.pub
+credentials.*
+secrets.*
+
+# =========================
+# EDITORS
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OPERATING SYSTEM
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# LOGS
+# =========================
+*.log
+
+# Environment & Secrets
+.env
+.env.*
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+vendor/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build Outputs & Caches
+dist/
+build/
+out/
+target/
+.next/
+.nuxt/
+.cache/
+*.tsbuildinfo
+
+# Logs & Temporary Files
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Testing & Coverage
+coverage/
+.nyc_output/
+.pytest_cache/
+htmlcov/
+
+# OS-Generated Files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.iml
+*.sublime-workspace
