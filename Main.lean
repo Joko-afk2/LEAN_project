@@ -21,3 +21,15 @@ import Mathlib
 
 #check Real.pi
 #check Real.sqrt 2
+
+--==================
+
+theorem reflexivity (n : Nat) :
+n =n := by rfl
+#check @reflexivity
+
+--=====
+
+theorem implication (P : Prop) : P → P := by
+  intro h
+  exact h
