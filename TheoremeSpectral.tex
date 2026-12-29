@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern,amsmath,amssymb,amsthm,geometry}
+\geometry{margin=2.5cm}
+\newtheorem*{theorem*}{Théorème spectral}
+\newcommand{\ps}[2]{\langle #1, #2\rangle}
+
+\title{Théorème spectral réel}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{theorem*}
+Soit $T$ un endomorphisme symétrique d'un espace euclidien $E$ de dimension
+$n$. Alors $E$ admet une base orthonormée formée de vecteurs propres de $T$.
+\end{theorem*}
+
+On raisonne par récurrence sur $n$. Pour $n = 0$, la base vide convient.
+Supposons le résultat vrai en dimension $n$ et soit $\dim E = n+1$.
+
+\textbf{1. Existence d'une valeur propre.} La fonction
+$x \mapsto \ps{x}{Tx}$ est continue sur la sphère unité, qui est compacte :
+elle y atteint son maximum $\mu$ en un vecteur $e$. Soit $y \in e^{\perp}$
+unitaire. La fonction
+\[ g(t) = \ps{\cos t\, e + \sin t\, y}{T(\cos t\, e + \sin t\, y)} \]
+est maximale en $t = 0$, donc $g'(0) = 2\ps{Te}{y} = 0$. Ainsi
+$Te \in (e^{\perp})^{\perp} = \mathrm{Vect}(e)$, et $Te = \mu e$.
+
+\textbf{2. Stabilité de l'orthogonal.} Pour $x \in e^{\perp}$,
+\[ \ps{e}{Tx} = \ps{Te}{x} = \mu\ps{e}{x} = 0, \]
+donc $e^{\perp}$ est stable par $T$.
+
+\textbf{3. Récurrence.} La restriction de $T$ à $e^{\perp}$, de dimension $n$,
+est symétrique. Il existe donc une base orthonormée $(e_1, \dots, e_n)$ de
+$e^{\perp}$ formée de vecteurs propres. La famille $(e, e_1, \dots, e_n)$ est
+alors une base orthonormée de $E$ formée de vecteurs propres de $T$.
+
+
+\noindent\emph{Source de l'énoncé : polycopié d'algèbre linéaire}
+\end{document}
