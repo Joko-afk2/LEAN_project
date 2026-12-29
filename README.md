@@ -1,4 +1,8 @@
+
+
 # paper-lean4
+
+Quelques démonstrations de mathématiques écrites de mes cours en Lean 4 avec Mathlib.
 
 ## GitHub configuration
 
