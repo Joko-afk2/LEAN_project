@@ -17,7 +17,7 @@ theorem proposition17 :
   have h_le : Monoid.exponent Fˣ ≤ Fintype.card F - 1 := by
     rw [← Fintype.card_units]
     exact Nat.le_of_dvd Fintype.card_pos Group.exponent_dvd_card
-  -- Les q - 1 éléments non nuls sont racines de X^m - 1
+  -- les q - 1 éléments non nuls sont racines de X^m - 1
   have h_ge : Fintype.card F - 1 ≤ Monoid.exponent Fˣ := by
     have hsub : Finset.univ.image (Units.val : Fˣ → F) ⊆
         (nthRoots (Monoid.exponent Fˣ) (1 : F)).toFinset := by
@@ -37,7 +37,6 @@ theorem proposition17 :
   have hord : orderOf α = Fintype.card F - 1 := by
     rw [hα]
     exact le_antisymm h_le h_ge
-  -- Les puissances α^0, ..., α^(q-2) sont distinctes, donc on obtient tout Fˣ
   have himg : (Finset.range (Fintype.card F - 1)).image (fun k => α ^ k)
       = Finset.univ := by
     apply Finset.eq_univ_of_card
